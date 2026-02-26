@@ -1,0 +1,4 @@
+# Core — no external dependencies required for the base game
+
+# Optional: fetch 22,690 Traditional Chinese questions from TMMLU+
+# datasets>=2.0

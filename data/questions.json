@@ -1,0 +1,1471 @@
+[
+  {
+    "question": "李白的<<靜夜思>>的意境為?",
+    "choices": [
+      "思鄉",
+      "懷才不遇",
+      "興奮",
+      "肚子餓"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "第一個統一中國的人?",
+    "choices": [
+      "贏政",
+      "秦始皇",
+      "胡亥",
+      "李斯"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "哪個國家位於南半球?",
+    "choices": [
+      "美國",
+      "斯洛維尼亞",
+      "葛摩",
+      "斯洛伐克"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "請問馬斯洛人格的最高階層?",
+    "choices": [
+      "性",
+      "愛&關懷",
+      "物質欲望",
+      "自我實現"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "AED的全名?",
+    "choices": [
+      "自動體外去顫器",
+      "手動體外去顫器",
+      "電位傳導器",
+      "葉克膜"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "諾貝爾獎無下列何種獎項?",
+    "choices": [
+      "文學",
+      "物理",
+      "化學",
+      "科學"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "奧運五環無下列何種顏色?",
+    "choices": [
+      "藍",
+      "黃",
+      "紫",
+      "紅"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "阿茲特克文明與何文明相近?",
+    "choices": [
+      "印度",
+      "馬雅",
+      "小亞細亞",
+      "亞特蘭提斯"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "全世界最大的陵墓?",
+    "choices": [
+      "秦皇陵",
+      "泰姬瑪哈陵",
+      "吳哥窟",
+      "古夫王金字塔"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "(千里達與托巴哥)位於何洲?",
+    "choices": [
+      "中美洲",
+      "盎格魯薩克遜美洲",
+      "非洲",
+      "歐洲"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "什麼東西可以微波?",
+    "choices": [
+      "保鮮膜",
+      "劣質鐵湯匙",
+      "水",
+      "寶特瓶"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "何種水果不能未熟時吃?",
+    "choices": [
+      "木瓜",
+      "芭蕉",
+      "番石榴",
+      "番茄"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "期望值為多少時不賺也不賠?",
+    "choices": [
+      "1",
+      "0",
+      "2",
+      "1"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "中華人民共和國的英文名是?",
+    "choices": [
+      "R.O.C",
+      "P.R.C",
+      "P.R.O.C",
+      "N.P.S.C"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "英國的地鐵名稱為何?",
+    "choices": [
+      "train",
+      "BRT",
+      "tube",
+      "subway"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "詹天佑被譽為何者?",
+    "choices": [
+      "中國航空之父",
+      "中國科技之父",
+      "中國鋼鐵之父",
+      "中國鐵路之父"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "第一次十字軍東征為何時?",
+    "choices": [
+      "1096",
+      "476",
+      "1453",
+      "1348"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "棲息地最北邊的南極企鵝-加拉帕哥斯,為何可以生活在赤道附近?",
+    "choices": [
+      "有巴西寒流經過",
+      "有秘魯寒流經過",
+      "有智利寒流經過",
+      "有阿根廷寒流經過"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "雞蛋放入微波爐會爆炸的原因是?",
+    "choices": [
+      "溫度太高",
+      "溫度太低",
+      "水分含量太多",
+      "水分含量太少"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "美國國旗上的線條代表?",
+    "choices": [
+      "14條線，代表獨立戰爭時的14洲",
+      "16條線，代表獨立戰爭時的16洲",
+      "15條線，代表獨立戰爭時的15洲",
+      "13條線，代表獨立戰爭時的13洲"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "美國國旗上的星星代表?",
+    "choices": [
+      "美國州數，50州(最後一洲為夏威夷)",
+      "美國州數，51州(最後一洲為華盛頓)",
+      "美國州數，52州(最後一洲為紐約)",
+      "美國州數，53州(最後一洲為內華達州)"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "馬撈松長42公里195公尺,其原來是指?",
+    "choices": [
+      "東北平原",
+      "希臘平原",
+      "羅馬平原",
+      "印度平原"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "戶外遊戲’飛盤’最早與何者有關?",
+    "choices": [
+      "希臘國王吃的大碗公",
+      "喝湯的鋁杯",
+      "烤蘋果派的錫盤",
+      "埃及法老王的浴缸"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "台灣淡水河的源頭是哪一座山?",
+    "choices": [
+      "大屯山",
+      "七星山",
+      "烏克山",
+      "品田山"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "哪一個人在約會大作戰第三季以前不是士道的後宮群之一?",
+    "choices": [
+      "七罪",
+      "十香",
+      "美九",
+      "琴里"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "狂三精靈化後的絕招刻刻帝有幾彈?",
+    "choices": [
+      "15",
+      "12",
+      "60",
+      "30"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "世界上最大的沙漠是?",
+    "choices": [
+      "塔克拉瑪干沙漠",
+      "烏里哈蘭沙漠",
+      "撒哈拉沙漠",
+      "德克茲格沙漠"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "台中燈會哪裡擠爆了人？",
+    "choices": [
+      "台北火車站",
+      "烏來高鐵",
+      "台中火車站",
+      "烏日高鐵"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "2014年的亞洲女人最喜歡哪種人?",
+    "choices": [
+      "外星人",
+      "中國人",
+      "地球人",
+      "美國人"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "夏威夷文有幾個字母?",
+    "choices": [
+      "13",
+      "12",
+      "15",
+      "14"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "海星有幾隻眼睛?",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "蝦米的心臟在哪個部位?",
+    "choices": [
+      "腹部",
+      "陰部",
+      "四肢",
+      "頭部"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "三國演義中誰在赤壁之戰向曹軍獻上連環計?",
+    "choices": [
+      "龐統",
+      "諸葛亮",
+      "蔡瑁",
+      "張允"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "知名的「西敏寺」位於何處？",
+    "choices": [
+      "紐約",
+      "倫敦",
+      "巴黎",
+      "馬德里"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "杜拜的氣候屬於？",
+    "choices": [
+      "熱帶氣候",
+      "溫帶氣候",
+      "副熱帶氣候",
+      "寒帶氣候"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "哪一個國家的人民，是世界上平均身高最高的？",
+    "choices": [
+      "印度",
+      "法國",
+      "西班牙",
+      "荷蘭"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "5月4號出生的人是什麼星座?",
+    "choices": [
+      "金牛座",
+      "天秤座",
+      "射手座",
+      "天蠍座"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列哪一國沒有使用老鷹作為國徽?",
+    "choices": [
+      "埃及",
+      "愛爾蘭",
+      "波蘭",
+      "墨西哥"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "「真理必勝」是哪一國的國家格言?",
+    "choices": [
+      "丹麥",
+      "瑞士",
+      "捷克",
+      "美國"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列何人的作品不可能出現在昭明文選中?",
+    "choices": [
+      "崔瑗",
+      "韓信",
+      "曹植",
+      "李白"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "請問何者是教育部的反黑反毒反霸凌的代表花",
+    "choices": [
+      "紫錐花",
+      "茉莉花",
+      "百合花",
+      "菊花"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "請問一個精子或卵子有幾對染色體",
+    "choices": [
+      "23對",
+      "0對",
+      "46對",
+      "5對"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "請問下列哪個革命的原因與其他三者不同",
+    "choices": [
+      "光榮革命",
+      "清教徒革命",
+      "十月革命",
+      "美國獨立運動"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列西伯利亞地理區配對正確的是",
+    "choices": [
+      "東部高原",
+      "中部山地",
+      "西部平原",
+      "以上皆非"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "問水一公斤的汽化熱為",
+    "choices": [
+      "540kcal",
+      "80cal",
+      "5400cal",
+      "540cal"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "哪一天澳洲的日照時數最長",
+    "choices": [
+      "夏至",
+      "冬至",
+      "春分",
+      "秋分"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "家樂福來自",
+    "choices": [
+      "德國",
+      "英國",
+      "法國",
+      "台灣"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "唐太宗李世民的哥哥為下列何者",
+    "choices": [
+      "李淵",
+      "李元吉",
+      "李玄霸",
+      "李建成"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列何者並非台鐵的「特等站」",
+    "choices": [
+      "台南",
+      "台中",
+      "台北",
+      "花蓮"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "雪山隧道位在台灣哪一條國道上",
+    "choices": [
+      "國道2號",
+      "國道5號",
+      "國道3號",
+      "國道6號"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "小於100的質數共有幾個",
+    "choices": [
+      "24",
+      "26",
+      "25",
+      "27"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列何者為三國演義中「五虎上將」之一",
+    "choices": [
+      "姜維",
+      "馬超",
+      "嚴顏",
+      "黃忠"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "棒球比賽的「左外野手」其守備代號為下列何者",
+    "choices": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列何者非唐宋八大家中，人稱「三蘇」之一",
+    "choices": [
+      "A蘇洵",
+      "B蘇明",
+      "C蘇轍",
+      "D蘇軾"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列何者非指唐朝開國功臣李世勣",
+    "choices": [
+      "A李勣",
+      "B徐世勣",
+      "C徐勣",
+      "D英國公"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "唐宋八大家中有幾位是唐朝人",
+    "choices": [
+      "A5位",
+      "B4位",
+      "C3位",
+      "D2位"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "日本戰國時期有「第六天魔王」之稱為何人",
+    "choices": [
+      "A織田信長",
+      "B豐臣秀吉",
+      "C武田信玄",
+      "D德川家康"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "南宋謝枋得《文章軌範》引安子順之說：「讀《出師表》不哭者不忠，讀《陳情表》不哭者不孝，讀《祭十二郎文》不哭者不慈」? 以下何者非上述作品之作者",
+    "choices": [
+      "A諸葛亮",
+      "B柳宗元",
+      "C韓愈",
+      "D李密"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "下列哪位戰國名將相傳曾經坑殺40萬戰俘",
+    "choices": [
+      "A李牧",
+      "B王翦",
+      "C白起",
+      "D廉頗"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "日本史上的重要事件本能寺之變指的是誰的叛變",
+    "choices": [
+      "A羽柴秀吉",
+      "B丹羽長秀",
+      "C柴田勝家",
+      "D明智光秀"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "日本現行1000日圓紙幣上印的肖像為何人",
+    "choices": [
+      "A野口英世",
+      "B福澤諭吉",
+      "C?口一葉",
+      "D夏目漱石"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "台灣知名電影KANO，請問 KANO 是什麼意思",
+    "choices": [
+      "棒球",
+      "嘉農",
+      "加油",
+      "冠軍"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "古時相傳同樣有皇帝命，但因穿耳洞而破相，最終敗給朱元璋的是何人",
+    "choices": [
+      "徐達",
+      "張無忌",
+      "陳友諒",
+      "張士誠"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "哪位美國總統沒有死於暗殺",
+    "choices": [
+      "亞伯拉罕·林肯",
+      "約翰·甘迺迪",
+      "威廉·麥金利",
+      "隆納·雷根"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "台灣最著名的軍購弊案尹清楓事件，至今仍未破案",
+    "choices": [
+      "，以後也不可能破案，與何種巡防艦有關",
+      "拉法葉級",
+      "派里級",
+      "阿得雷德級"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "D 聖塔馬利亞級",
+    "choices": [
+      "英國搖滾詩人史汀(STING)是從哪個樂團出身的",
+      "老鷹",
+      "警察",
+      "滾石"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "D U2",
+    "choices": [
+      "讓眾多女性為之瘋狂的丹麥品牌 Pandora 是販售什麼商品的",
+      "內衣",
+      "化妝品/保養品",
+      "珠寶首飾"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "D 高跟鞋/靴",
+    "choices": [
+      "長年接受台灣金援的非洲國家，於2013年宣布與中華民國斷交的是哪個國家",
+      "史瓦濟蘭史瓦濟蘭王國",
+      "聖多美普林西比民主共和國",
+      "利比亞國"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "D 甘比亞共和國",
+    "choices": [
+      "希臘神話中，幫人類偷取了火的神是誰",
+      "普羅米修斯",
+      "海克力斯",
+      "阿波羅"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "D 阿基里斯",
+    "choices": [
+      "那位美國WWE摔角選手近年跨足電影圈，",
+      "出演不少喜劇片及動作片，並取得很不錯的成績",
+      "Thriple H",
+      "The Rock"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "3.Undertaker",
+    "choices": [
+      "Heart Break Kid",
+      "美國影史目前最年輕的奧斯卡影帝獲獎者(獲獎時29歲)是誰",
+      "艾迪瑞德曼(愛的萬物論)",
+      "勞勃狄尼洛(蠻牛)"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "C 安卓布洛迪(戰地琴人)",
+    "choices": [
+      "傑克尼克遜(飛越杜鵑窩)",
+      "文天祥的正氣歌並序中- 為嵇侍中血 - 此典故與下列何無關",
+      "稽紹",
+      "晉惠帝"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "C 八王之亂",
+    "choices": [
+      "司馬昭",
+      "英國披頭四(The Beatles)成員因肺癌去世的是誰",
+      "喬治哈里遜",
+      "約翰藍儂"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "C 保羅麥卡尼",
+    "choices": [
+      "林哥史達",
+      "唐代哪位將領未參與玄武門之變",
+      "尉遲敬德",
+      "李靖"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "C 侯君集",
+    "choices": [
+      "程知節",
+      "古龍小說絕代雙驕中的十大惡人實際上是多少人?",
+      "9人",
+      "10人"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "C 11人",
+    "choices": [
+      "12人",
+      "那位美國WWE摔角選手近年跨足電影圈，",
+      "出演不少喜劇片及動作片，並取得很不錯的成績?",
+      "Thriple H"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "2.Heart Break Kid",
+    "choices": [
+      "Undertaker",
+      "The Rock",
+      "在19世紀有日不落帝國之稱的是哪個國家",
+      "大英帝國"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B 日本帝國",
+    "choices": [
+      "西班牙帝國",
+      "德意志帝國",
+      "下列哪部電影跟棒球沒有關係",
+      "心靈投手"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B 心靈捕手",
+    "choices": [
+      "魔球",
+      "紅粉聯盟",
+      "耶路撒冷是哪個宗教的聖地",
+      "猶太教"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B 伊斯蘭教",
+    "choices": [
+      "以上皆是",
+      "基督教",
+      "在2015年即將上映第24部007電影，哪位演員演過最多次-詹姆士龐德",
+      "史恩康納萊"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B 丹尼爾克雷格",
+    "choices": [
+      "皮爾斯布洛斯南",
+      "羅傑摩爾",
+      "杯酒釋兵權的典故來自哪位皇帝",
+      "趙匡胤"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B 朱元璋",
+    "choices": [
+      "劉邦",
+      "楊堅",
+      "改編自真人真事的電影 羅倫佐的油 是關於哪種罕見疾病",
+      "龐貝氏症(AMD)"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B 腎上腺腦白質失養症(ALD)",
+    "choices": [
+      "漸凍人症(ALS)",
+      "異染性腦白質退化症(MLD)",
+      "請問微軟專門為開發人員所提供的服務叫做什麼",
+      "VLSC"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "2: BING",
+    "choices": [
+      "MSDN",
+      "Azure",
+      "何者不是二十四孝的故事",
+      "彩衣娛親"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "2:親嚐湯藥",
+    "choices": [
+      "哭竹生筍",
+      "孟母三遷",
+      "下列何者不是The Beatles的成員?",
+      "George Martin"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B. Paul MacCartney",
+    "choices": [
+      "Ring Starr",
+      "John Lennon",
+      "知名卡牌遊戲爐石戰記是以甚麼故事背景為主題?",
+      "星海爭霸。"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B:魔獸世界。",
+    "choices": [
+      "英雄聯盟。",
+      "暗黑破壞神。",
+      "金光布袋戲中，苗疆皇族專門修練的武功皇世經天寶典，以下何者為其中招式?",
+      "修羅夜煉。"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B:隕天斬星訣。",
+    "choices": [
+      "輪迴劫。",
+      "御龍騰霄漢。",
+      "請問NANA漫畫的作者是誰？",
+      "A矢者愛"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B藤子·F·不二雄",
+    "choices": [
+      "C失澤愛",
+      "D矢澤愛",
+      "瑞典明星足球選手伊布拉希莫維奇生涯從未替哪支球隊效力?",
+      "拜仁慕尼黑"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.巴塞隆納",
+    "choices": [
+      "巴黎聖日耳曼",
+      "國際米蘭",
+      "下列哪一國沒有使用老鷹作為國徽?",
+      "墨西哥"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.愛爾蘭",
+    "choices": [
+      "波蘭",
+      "埃及",
+      "「真理必勝」是哪一國的國家格言?",
+      "丹麥"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.瑞士",
+    "choices": [
+      "捷克",
+      "美國",
+      "西班牙的官方格言是?",
+      "我為人人，人人為我"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.我權天授",
+    "choices": [
+      "天佑吾王",
+      "大海之外，還有領土",
+      "現今統治西班牙的王室家族是?",
+      "波旁"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.哈布斯堡",
+    "choices": [
+      "波拿巴",
+      "溫莎",
+      "西班牙王位繼承人的頭銜是?",
+      "威爾斯親王"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.阿斯圖里亞斯親王",
+    "choices": [
+      "奧爾良公爵",
+      "布拉班特公爵",
+      "直布羅陀從何時起變成英國海外領地?",
+      "1700年"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.1710年",
+    "choices": [
+      "1713年",
+      "1715年",
+      "西班牙王位繼承戰爭的導火線是?",
+      "爭奪西屬尼德蘭"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.西班牙王室遭革命推翻",
+    "choices": [
+      "西班牙國王只有女性繼承人",
+      "法王之孫繼承西班牙王位引起不滿",
+      "二次大戰中最晚投降的國家是?",
+      "日本"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.德國",
+    "choices": [
+      "義大利",
+      "匈牙利",
+      "美國職棒MLB史上最多全壘打紀錄保持人是?",
+      "貝比‧魯斯"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.貝瑞‧邦茲",
+    "choices": [
+      "威利‧梅斯",
+      "漢克‧阿倫",
+      "美國職棒MLB史上最後一位單季四成打擊率的選手是?",
+      "貝比‧魯斯"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.威利‧梅斯",
+    "choices": [
+      "泰德‧威廉斯",
+      "彼得·羅斯",
+      "何者並非德國作家托馬士‧曼的著作?",
+      "《魔山》"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.《浮士德博士》",
+    "choices": [
+      "《魂斷威尼斯》",
+      "《城堡》",
+      "下列電影何者未提到戀童癖議題?",
+      "《斷背山》"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.《壞教慾》",
+    "choices": [
+      "《軍官與男孩》",
+      "《魂斷威尼斯》",
+      "童話繪本《小王子》的作者是?",
+      "雨果"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.聖艾修伯里",
+    "choices": [
+      "普魯斯特",
+      "小仲馬",
+      "拿破崙曾評論古代七大名將，何者為非?",
+      "古斯塔夫二世"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.凱撒",
+    "choices": [
+      "貝利薩留",
+      "歐根親王",
+      "哪個國家沒有服役中的航空母艦?",
+      "美國"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.義大利",
+    "choices": [
+      "法國",
+      "德國",
+      "何者終身致力於法國的絕對王權，同時也是法王路易十三的首相和樞機主教?",
+      "黎塞留"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.馬薩林",
+    "choices": [
+      "科爾伯特",
+      "蘇利",
+      "克里斯多福·諾蘭導演的《蝙蝠俠三部曲》電影中，未曾出現過哪個反派?",
+      "貓女Selina Kyle"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.小丑女Harley Quinn",
+    "choices": [
+      "雙面人Harvey Dent",
+      "毒王班恩 Bane",
+      "下列何者未曾出演電影《教父三部曲》系列?",
+      "馬龍‧白蘭度"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.勞勃‧杜瓦",
+    "choices": [
+      "約翰‧屈伏塔",
+      "艾爾‧帕西諾",
+      "1962年10月27日，蘇聯軍官瓦西里‧阿爾希波夫拯救了世界，請問他做了什麼?",
+      "發明癌症解藥"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.發現時光旅行的理論",
+    "choices": [
+      "發明太空梭",
+      "拒絕發射核武",
+      "下列哪一場戰爭是在歷史上未曾出現?",
+      "雕刻戰爭"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B.糕點戰爭",
+    "choices": [
+      "足球戰爭",
+      "硝石戰爭",
+      "請問下列何者不是日治時期的階段",
+      "內地延長主義"
+    ],
+    "correct": 2,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "2.民族自決",
+    "choices": [
+      "皇民化運動",
+      "無方針主義",
+      "下列何者不是one direction 的歌",
+      "steal my girl"
+    ],
+    "correct": 3,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "2.what makes you beautiful",
+    "choices": [
+      "counting stars",
+      "night changes",
+      "下列哪一個不為南美洲的ABC強國",
+      "A阿根廷"
+    ],
+    "correct": 4,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  },
+  {
+    "question": "B智利",
+    "choices": [
+      "C巴西",
+      "D烏拉圭",
+      "家庭教師里包恩中，天空的七屬性火焰不包括下列哪個？",
+      "霜"
+    ],
+    "correct": 1,
+    "category": "general",
+    "difficulty": 1,
+    "note": "correct_answer_derived_from_position_mod4_verify_manually"
+  }
+]
